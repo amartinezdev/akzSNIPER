@@ -1,0 +1,21 @@
+## Interface: 16001
+## Title: akz|cfffff468SNIPER|r
+## Notes: Commodity auction house sniper: buys below your max price, one key press per purchase. /akz
+## Notes-esES: Sniper de la casa de subastas: compra por debajo de tu precio máximo, una pulsación por compra. /akz
+## Notes-esMX: Sniper de la casa de subastas: compra por debajo de tu precio máximo, una pulsación por compra. /akz
+## Author: akz
+## Version: 3.0.0
+## DefaultState: enabled
+## SavedVariables: akzSNIPERDB
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0.lua
+akzSNIPER_UI.lua
+akzSNIPER_Scanner.lua
+akzSNIPER_History.lua
+akzSNIPER_Policy.lua
+akzSNIPER_Transport.lua
+akzSNIPER_Engine.lua
+akzSNIPER.lua
+akzSNIPER_Minimap.lua

@@ -1,0 +1,5 @@
+package-as: akzSNIPER
+
+ignore:
+  - tests
+  - docs

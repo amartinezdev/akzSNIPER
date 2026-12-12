@@ -1,0 +1,5 @@
+tests/session_*_diagnostics.json
+tests/fixture_*.lua
+__pycache__/
+*.pyc
+CLAUDE.md
